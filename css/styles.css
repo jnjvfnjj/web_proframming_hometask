@@ -1,0 +1,198 @@
+/* Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4faff;
+    color: #222;
+}
+
+header {
+    background: #1976d2;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.section-group {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.section-group h2 {
+    color: #1565c0;
+    margin-bottom: 1rem;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    background: #1976d2;
+    color: white;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: #0d47a1;
+}
+
+footer {
+    background: #1976d2;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* Skip link accessibility */
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    width: auto;
+    height: auto;
+    padding: 0.5rem;
+    background: #fff;
+    color: #1976d2;
+    border: 2px solid #1976d2;
+    z-index: 1000;
+}
+
+/* --- Images under sections --- */
+.section-img {
+    width: 120px;
+    height: auto;
+    margin: 0.5rem auto 1rem auto;
+    display: block;
+}
+
+/* Контейнер для секции */
+    .section-group {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 40px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: #f9f9f9;
+    }
+
+    /* Левая колонка (ссылки) */
+    .nav-links {
+      display: flex;
+      flex-direction: column; /* ссылки столбиком */
+      gap: 10px;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #1976d2;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      background: #0d47a1;
+    }
+
+    /* Правая колонка (картинка) */
+    .exercise-img {
+      width: 250px;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    /* Адаптивность: на маленьких экранах всё в колонку */
+    @media (max-width: 768px) {
+      .section-group {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .exercise-img {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+
+
+        /* Дополнительные стили для страницы упражнения */
+
+        article {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px auto;
+            max-width: 900px;
+        }
+
+        pre {
+            background: #272822;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        code {
+            font-family: monospace;
+            font-size: 0.95rem;
+        }
+
+        .exN-example {
+            margin-top: 15px;
+            padding: 20px;
+            border: 2px dashed #1976d2;
+            background: #e3f2fd;
+            border-radius: 6px;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 600px) {
+            article {
+                padding: 15px;
+            }
+            pre {
+                font-size: 0.85rem;
+            }
+        }
